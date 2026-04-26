@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# AI Models (Çok büyük oldukları için yüklenmez)
+models/
+*.safetensors
+*.bin
+*.ckpt
+
+# Dataset & Outputs (Kişisel veriler ve resimler)
+dataset/
+api_outputs/
+*.png
+*.jpg
+*.jpeg
+sonuc.png
+
+# System
+.DS_Store
+.idea/
+.vscode/

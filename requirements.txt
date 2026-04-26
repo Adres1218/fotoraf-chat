@@ -1,0 +1,16 @@
+diffusers
+transformers
+torchvision
+accelerate
+torch
+gradio
+pillow
+safetensors
+numpy
+rich
+fastapi
+uvicorn
+python-multipart
+peft
+bitsandbytes
+requests
